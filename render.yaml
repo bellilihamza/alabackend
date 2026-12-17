@@ -52,7 +52,7 @@ services:
       # One-time starter catalog (src/seed/starter-catalog.ts). Only runs when
       # the database has no apps and no categories.
       - key: SEED_STARTER_CATALOG
-        value: "true"
+        value: "false" # already done on 2026-12-17
 
       # Optional extra allowed origins, comma separated
       - key: CORS_ORIGINS
