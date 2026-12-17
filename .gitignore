@@ -122,3 +122,11 @@ coverage
 ############################
 
 
+.env
+.env.*
+!.env.example
+.strapi
+dist
+build
+exports
+.strapi-updater.json

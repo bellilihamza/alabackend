@@ -16,6 +16,10 @@
       "type": "string",
       "required": true
     },
+    "slug": {
+      "type": "uid",
+      "targetField": "name"
+    },
     "description": {
       "type": "text",
       "required": true
@@ -24,11 +28,16 @@
       "type": "string",
       "required": true
     },
+    "websiteUrl": {
+      "type": "string"
+    },
     "logo": {
       "type": "media",
       "multiple": false,
       "required": false,
-      "allowedTypes": ["images"]
+      "allowedTypes": [
+        "images"
+      ]
     },
     "rating": {
       "type": "decimal",
@@ -46,7 +55,9 @@
       "type": "media",
       "multiple": true,
       "required": false,
-      "allowedTypes": ["images"]
+      "allowedTypes": [
+        "images"
+      ]
     },
     "version": {
       "type": "string",
