@@ -49,6 +49,11 @@ services:
       - key: CLOUD_SECRET_KEY
         sync: false
 
+      # One-time starter catalog (src/seed/starter-catalog.ts). Only runs when
+      # the database has no apps and no categories.
+      - key: SEED_STARTER_CATALOG
+        value: "true"
+
       # Optional extra allowed origins, comma separated
       - key: CORS_ORIGINS
         sync: false

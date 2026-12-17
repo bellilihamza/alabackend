@@ -42,8 +42,7 @@
     "rating": {
       "type": "decimal",
       "min": 0,
-      "max": 5,
-      "default": 0
+      "max": 5
     },
     "downloads": {
       "type": "string"
@@ -60,8 +59,7 @@
       ]
     },
     "version": {
-      "type": "string",
-      "default": "1.0.0"
+      "type": "string"
     },
     "fileSize": {
       "type": "string"

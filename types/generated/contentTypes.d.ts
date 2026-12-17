@@ -412,15 +412,14 @@ export interface ApiApplicationApplication extends Struct.CollectionTypeSchema {
           min: 0;
         },
         number
-      > &
-      Schema.Attribute.DefaultTo<0>;
+      >;
     screenshots: Schema.Attribute.Media<'images', true>;
     slug: Schema.Attribute.UID<'name'>;
     systemRequirements: Schema.Attribute.Text;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    version: Schema.Attribute.String & Schema.Attribute.DefaultTo<'1.0.0'>;
+    version: Schema.Attribute.String;
     websiteUrl: Schema.Attribute.String;
   };
 }
